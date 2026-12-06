@@ -1,0 +1,12 @@
+subscription forms: 15
+shortened disclosure: 126
+contact labels: 145
+pages: 123
+removed notes: 127
+footer labels: 108
+contact forms: 1
+photo links disabled: 17
+profile buttons removed: 17
+article links: 60
+Anchor links checked: 2972
+No original-site or team profile anchor links found.

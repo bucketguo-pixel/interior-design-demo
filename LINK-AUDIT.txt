@@ -1,0 +1,10 @@
+LOCAL NAVIGATION AUDIT
+Pages: 123
+Anchor links checked: 3006
+Reachable from index.html: 123
+External clickable links: 0
+Missing local link targets or fragment IDs: 0
+Missing direct src / stylesheet references: 0
+Local-only preview forms: 16
+Legacy embedded scripts removed; new pages retain motion and shared navigation.
+Browser test: Chromium attempted direct file:// loading; blocked by the runtime administrator (ERR_BLOCKED_BY_ADMINISTRATOR). Actual browser interactions and rendering remain unverified.
